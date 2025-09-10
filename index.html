@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Formularios  </title>
+</head>
+<body> <form action="procesar.php" method="post">
+  
+  <!-- Campo de texto -->
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre">
+
+  <!-- Campo de correo -->
+  <label for="correo">Correo:</label>
+  <input type="email" id="correo" name="correo">
+
+  <!-- Botón de envío -->
+  <input type="submit" value="Enviar">
+
+
+  <select name="pais">
+  <option value="mx">México</option>
+  <option value="es">España</option>
+</select>
+
+<fieldset>
+  <legend>Datos Personales</legend>
+  <input type="text" name="nombre">
+</fieldset>
+
+<form action="subir.php" method="post" enctype="multipart/form-data">
+  <input type="file" name="archivo">
+</form>
+
+<input type="text" name="usuario" autocomplete="on">
+
+</form>
+  <h1>              </h1>
+  <p>                 </p>
+  <img src="">
+</body>
+</html>
